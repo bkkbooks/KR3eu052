@@ -1,0 +1,469 @@
+canonical_identifier: bkk:krp/KR3eu052/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eu052/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 瀉疫新論
+  identifiers:
+    krp: KR3eu052
+  tags:
+    kr-categories: KR3eu
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu052.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eu052_000-jc.yaml, hash: 'sha256:ec1992c25c36fdec016f6db77c53f6620d30c23bdf19d5ffb96b2b4f6267e61a'}
+  - {seq: 1, filename: KR3eu052_001-jc.yaml, hash: 'sha256:4c4fb0da891121f994401dbf412f1db71ef56c57e8578b106d781356c4e2ed33'}
+  - {seq: 3, filename: KR3eu052_003-jc.yaml, hash: 'sha256:2aa4f2f4ed11cd04792d5a2a2b6aa2bdb84ea858edbe4c883c08147637b68780'}
+  - {seq: 0, filename: KR3eu052_000-jc.yaml, hash: 'sha256:3b83b315bdf39ac3d51d31a4a4c426ea71c3bb07a734dd18f65380b2266ffdb0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eu052_000-jc.markers.yaml, hash: 'sha256:5f9f9d6a5ad05d672602337e3c0eff0e8bfd14ac3dcc780bdb9e2cbfa1d79088'}
+  - {seq: 1, role: markers, filename: assets/KR3eu052_001-jc.markers.yaml, hash: 'sha256:9a00c6c19fd29082c2fa9e17cf5b5639a87e918b0b4f07907c949ceb87b9b01f'}
+  - {seq: 3, role: markers, filename: assets/KR3eu052_003-jc.markers.yaml, hash: 'sha256:2ef709c4b4f77d3f975ddf70842a2e298a9aba72e390f7fad45dbd5944780283'}
+  - {seq: 0, role: markers, filename: assets/KR3eu052_000-jc.markers.yaml, hash: 'sha256:5f9f9d6a5ad05d672602337e3c0eff0e8bfd14ac3dcc780bdb9e2cbfa1d79088'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eu052_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 408
+  label: 序一
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu052_jc_000-d3.h1s1
+    span:
+    - front
+    - 408
+    - 759
+  label: 序二
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu052_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 484
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5.h1s1
+    span:
+    - body
+    - 0
+    - 17990
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d2
+    span:
+    - body
+    - 2
+    - 1109
+  label: 異域傳染
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d3
+    span:
+    - body
+    - 1109
+    - 1536
+  label: 大疫之歲宜清解逐穢
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d4
+    span:
+    - body
+    - 1536
+    - 2209
+  label: 寒熱因時或熱症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d5
+    span:
+    - body
+    - 2209
+    - 2881
+  label: 戒發表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d6
+    span:
+    - body
+    - 2881
+    - 3738
+  label: 論下法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d7
+    span:
+    - body
+    - 3738
+    - 4577
+  label: 暴解之後忌溫劑
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d8
+    span:
+    - body
+    - 4577
+    - 4944
+  label: 疾有主客
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d9
+    span:
+    - body
+    - 4944
+    - 6563
+  label: 病症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d10
+    span:
+    - body
+    - 6563
+    - 7475
+  label: 脈
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d11
+    span:
+    - body
+    - 7475
+    - 7870
+  label: 舌苔舌冰冷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d12
+    span:
+    - body
+    - 7870
+    - 9233
+  label: 治法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d13
+    span:
+    - body
+    - 9233
+    - 9844
+  label: 嘔吐
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d14
+    span:
+    - body
+    - 9844
+    - 10285
+  label: 渴
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d15
+    span:
+    - body
+    - 10285
+    - 11635
+  label: 厥冷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d16
+    span:
+    - body
+    - 11635
+    - 11868
+  label: 唇甲青紫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d17
+    span:
+    - body
+    - 11868
+    - 12123
+  label: 轉筋
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d18
+    span:
+    - body
+    - 12123
+    - 12404
+  label: 目眩直視目反露睛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d19
+    span:
+    - body
+    - 12404
+    - 12776
+  label: 呃逆
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d20
+    span:
+    - body
+    - 12776
+    - 13113
+  label: 發斑
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d21
+    span:
+    - body
+    - 13113
+    - 13351
+  label: 結胸
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d22
+    span:
+    - body
+    - 13351
+    - 13535
+  label: 腹痛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d23
+    span:
+    - body
+    - 13535
+    - 13854
+  label: 蛔蟲
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d24
+    span:
+    - body
+    - 13854
+    - 13927
+  label: 口中糜爛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d25
+    span:
+    - body
+    - 13927
+    - 14106
+  label: 解後大小便不利
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d26
+    span:
+    - body
+    - 14106
+    - 14492
+  label: 痧復
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d27
+    span:
+    - body
+    - 14492
+    - 15103
+  label: 妊娠
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d28
+    span:
+    - body
+    - 15103
+    - 15437
+  label: 發狂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d29
+    span:
+    - body
+    - 15437
+    - 15717
+  label: 下血
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d30
+    span:
+    - body
+    - 15717
+    - 15978
+  label: 變證
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d31
+    span:
+    - body
+    - 15978
+    - 16218
+  label: 死症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d32
+    span:
+    - body
+    - 16218
+    - 16321
+  label: 禁忌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d33
+    span:
+    - body
+    - 16321
+    - 16751
+  label: 預防
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu052_jc_001-d5d34
+    span:
+    - body
+    - 16751
+    - 17990
+  label: 或問
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eu052_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 10707
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eu052_jc_003-d6d2
+    span:
+    - body
+    - 2
+    - 5089
+  label: 藥法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eu052_jc_003-d6d3
+    span:
+    - body
+    - 5089
+    - 5350
+  label: 刺法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eu052_jc_003-d6d4
+    span:
+    - body
+    - 5350
+    - 5616
+  label: 除穢薰法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eu052_jc_003-d6d5
+    span:
+    - body
+    - 5616
+    - 10707
+  label: 治驗
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu052_jc_000-d7.h1s1
+    span:
+    - body
+    - 0
+    - 203
+  label: 跋一
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu052_jc_000-d8.h1s1
+    span:
+    - body
+    - 203
+    - 473
+  label: 跋二
+  type: section
+  level: 1
+hash: sha256:3bc857bb9b71837404c9c4d63f46c21fd141632db4202c81e547f7c0e95681cc
